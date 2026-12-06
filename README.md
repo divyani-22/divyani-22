@@ -18,7 +18,7 @@ Hello! I'm **Divyani Papalkar**, an AI/ML enthusiast who loves working with Pyth
 - 🔭 Currently working on a beginner-friendly ML project
 - 👯 Looking to collaborate on open-source AI/ML projects, or anything involving Python
 - 🤝 Looking for help understanding deep learning concepts better
-- 🌱 Currently learning deep learning fundamentals and how to read ML research papers
+- 🌱 Currently learning about fundamentals of open source contribution.
 - 💬 Ask me about Python, pandas, or anything data science related
 - ⚡ Fun fact: I've never closed a tab willingly — my browser just crashes and decides for me
 
@@ -62,19 +62,13 @@ Hello! I'm **Divyani Papalkar**, an AI/ML enthusiast who loves working with Pyth
 
 ## 🚀 Featured Projects
 
-### 📰 Fake News Detector
-🔗 [github.com/divyani-22/fake-news-detector](https://github.com/divyani-22/fake-news-detector)
-**Tech Stack:** Python, scikit-learn, Flask
-- Paste in an Indian news headline and get an instant Real/Fake verdict
-- Trained on the IFND (Indian Fake News Detection) dataset using scikit-learn
-- Deployed as a lightweight Flask web app for quick, real-time checks
+- **PulseForge – AI-Powered Health Monitoring:** IoT-based real-time patient monitoring and intelligent health risk detection using machine learning. (YRC 2026 – Track Winner)
 
-### 📐 Interactive Area Lab
-🔗 [github.com/divyani-22/interactive-area-lab](https://github.com/divyani-22/interactive-area-lab)
-**Tech Stack:** JavaScript, Desmos API
-- Interactive virtual mathematics lab for visualizing the area between curves using definite integration
-- Dynamic graphing powered by the Desmos API
-- Step-by-step solutions to help build intuition, not just show the answer
+- **Vocalyze – Anonymous Employee Feedback:** AI-powered multilingual feedback platform with identity protection, sentiment insights and RAG-based search. (Synapse 1.0 – Winner)
+
+- **GreenYuva – Campus Sustainability:** Gamified climate-action platform featuring geofenced eco-activities, real-time AQI monitoring and an AI climate tutor. (Eco Vision 2026 – 2nd Place)
+
+- **Kisan Sathi – AI for Agriculture:** Intelligent farming assistant featuring crop disease detection, fertilizer recommendations, yield prediction and voice assistance.
 
 ---
 
