@@ -7,6 +7,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Lives-India-blue" alt="Lives in India" />
   <img src="https://img.shields.io/badge/Languages-English%20%26%20Hindi-brightgreen" alt="Languages: English & Hindi" />
+  <a href="https://github.com/divyani-22/divyani-22/blob/main/assets/Divyani_Papalkar_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-View%20PDF-red?logo=adobeacrobatreader&logoColor=white" alt="Resume" />
+  </a>
+  <a href="https://divyanipapalkar.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-blueviolet?logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
 ## About Me
